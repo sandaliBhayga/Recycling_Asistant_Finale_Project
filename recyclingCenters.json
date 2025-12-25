@@ -1,0 +1,86 @@
+[
+  {
+      "id": 1,
+      "name": "Neptune Recyclers",
+      "location": "Peliyagoda",
+      "latitude": 6.956306,
+      "longitude": 79.88283
+  },
+  {
+      "id": 2,
+      "name": "PLAS Techs (Pvt) Ltd",
+      "location": "Dehiwala",
+      "latitude": 6.8518,
+      "longitude": 79.8652
+  },
+  {
+      "id": 3,
+      "name": "Eco First Recycle",
+      "location": "Gorakapitiya",
+      "latitude": 6.8218,
+      "longitude": 79.9072
+  },
+  {
+      "id": 4,
+      "name": "Super Compost (Pvt) Ltd",
+      "location": "Homagama",
+      "latitude": 6.8449,
+      "longitude": 80.0024
+  },
+  {
+      "id": 5,
+      "name": "D. T. Enterprises",
+      "location": "Boralesgamuwa",
+      "latitude": 6.8218,
+      "longitude": 79.9072
+  },
+  {
+      "id": 6,
+      "name": "Green Lanka",
+      "location": "Ratmalana",
+      "latitude": 6.8218,
+      "longitude": 79.9072
+  },
+  {
+      "id": 7,
+      "name": "J. S Recycle Polythene",
+      "location": "Kosgama",
+      "latitude": 7.2459726,
+      "longitude": 79.90417
+  },
+  {
+      "id": 8,
+      "name": "Ciyasa Plastics",
+      "location": "Kaduwela",
+      "latitude": 6.956306,
+      "longitude": 79.88283
+  },
+  {
+      "id": 9,
+      "name": "Sachitha Plastic Manufacture (Pvt) Ltd",
+      "location": "Panagoda",
+      "latitude": 6.8518,
+      "longitude": 79.8652
+  },
+  {
+      "id": 10,
+      "name": "Viridis (Pvt) Ltd",
+      "location": "Homagama",
+      "latitude": 6.8218,
+      "longitude": 79.9072
+  },
+  {
+      "id": 11,
+      "name": "Cristal Plastics (Pvt) Ltd",
+      "location": "Dehiwala",
+      "latitude": 6.8449,
+      "longitude": 80.0024
+  },
+  {
+      "id": 12,
+      "name": "Dot Line Packaging",
+      "location": "Athurugiriya",
+      "latitude": 6.8218,
+      "longitude": 79.9072
+  }
+]
